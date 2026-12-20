@@ -4,6 +4,8 @@ BCA student at JC Bose University of Science and Technology, YMCA (Class of 2027
 
 I'm currently looking for an entry-level opportunity or internship in **Data Analytics, Python, or Machine Learning**.
 
+🌐 Portfolio: [yneeru42004-eng.github.io](https://yneeru42004-eng.github.io)
+
 ## 🛠️ Skills
 
 - **Languages:** Python, SQL, Java, C/C++, HTML
