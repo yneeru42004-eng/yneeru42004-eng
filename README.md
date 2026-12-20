@@ -16,8 +16,8 @@ I'm currently looking for an entry-level opportunity or internship in **Data Ana
 ### [Customer Segmentation using K-Means](https://github.com/yneeru42004-eng/customer-segmentation-kmeans)
 Grouped 200 mall customers into 5 segments based on income and spending score using K-Means clustering. **Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
-### Sales Data Analysis using SQL
-Analyzed sales data with SQL queries to find trends and key business insights. **Tools:** SQLite, SQL *(repo coming soon)*
+### [Sales Data Analysis using SQL](https://github.com/yneeru42004-eng/sales-analysis-sql)
+Designed and queried a SQLite e-commerce database (900+ orders) with JOINs, CTEs and window functions to analyze revenue, regional performance, discounting and customers inactive for 90+ days. **Tools:** SQL, SQLite, Python, Pandas, Matplotlib
 
 ## 🎓 Training
 
