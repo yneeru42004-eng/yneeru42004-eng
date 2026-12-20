@@ -7,7 +7,7 @@ I'm currently looking for an entry-level opportunity or internship in **Data Ana
 ## 🛠️ Skills
 
 - **Languages:** Python, SQL, Java, C/C++, HTML
-- **Data & ML:** Pandas, NumPy, Scikit-learn
+- **Data & ML:** Pandas, NumPy, Scikit-learn, Deep Learning
 - **Visualization:** Matplotlib, Seaborn
 - **Databases:** SQLite
 
